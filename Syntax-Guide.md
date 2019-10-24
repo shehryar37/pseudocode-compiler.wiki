@@ -44,7 +44,24 @@ For example:
 number <- 10
 word <- "Hello"
 ```
-_Warning: you cannot declare a variable and assign to it directly_  
-_Note: you must enclose expressions of variables of data type `STRING` and `CHAR` within double quotes_
+*Warning:* _it is not possible to declare a variable and assign to it on the same line_  
+*Note:* _enclose expressions of variables of data type `STRING` and `CHAR` within double quotes_
 
 ## Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+
+## Arithmetic Operators
+
+|Operation|Pseudocode|
+|:--------|:--------:|
+|Addition|`+`|
+|Subtraction|`-`|
+|Multiplication|`*`|
+|Division|`/`|
+|Exponent ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)|`^`|
+|Integer Division|`DIV`|
+|Modulus|`MOD`|
+
+*Note:* _Be wary of rules of precedence. For example:  
+```
+a <- 4 - 5 * 2    # a is equal to -6 and not -2
+```
