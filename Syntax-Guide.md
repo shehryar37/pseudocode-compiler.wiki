@@ -61,7 +61,7 @@ word <- "Hello"
 |Integer Division|`DIV`|
 |Modulus|`MOD`|
 
-*Note:* _Be wary of rules of precedence. For example:  
+*Note:* _Be wary of rules of precedence. For example_:  
 ```
 a <- 4 - 5 * 2    # a is equal to -6 and not -2
 ```
