@@ -109,7 +109,7 @@ Use the `+` sign to combine two or more strings. For example:
 first <- "Hello"
 second <- "World"
 
-OUTPUT first + " " + second    #Outputs 'Hello World'
+OUTPUT first + " " + second    # Outputs 'Hello World'
 ```
 
 ## Comments
