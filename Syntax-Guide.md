@@ -27,9 +27,24 @@ Variable declarations are written as:
 ```
 DECLARE <identifier> : <dataType>
 ```
-
 For example:  
 ```
 DECLARE number : INTEGER
 DECLARE word : STRING
 ```
+
+### Assignment
+
+Variable assignments are written as:
+```
+<identifier> <- <expression>
+```
+For example:
+```
+number <- 10
+word <- "Hello"
+```
+_Warning: you cannot declare a variable and assign to it directly_  
+_Note: you must enclose expressions of variables of data type `STRING` and `CHAR` within double quotes_
+
+## Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
