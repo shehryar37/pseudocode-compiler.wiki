@@ -13,7 +13,7 @@ Programming is a very powerful tool that allows you to solve complex problems by
 
 Pseudo supports four built-in data types:
 - `INTEGER`
-- `FLOAT`
+- `REAL`
 - `STRING`
 - `BOOLEAN`
 - `CHAR` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
@@ -44,10 +44,19 @@ For example:
 number <- 10
 word <- "Hello"
 ```
-*Warning:* _it is not possible to declare a variable and assign to it on the same line_  
-*Note:* _enclose expressions of variables of data type `STRING` and `CHAR` within double quotes_
+- it is not possible to declare a variable and assign to it on the same line  
+- enclose expressions of data type `STRING` and `CHAR` within double quotes
 
 ## Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+
+Constant declarations are written as:  
+```
+CONSTANT <identifier> <- <expression>
+```
+For example:
+```
+CONSTANT e <- 2.71
+```
 
 ## Arithmetic Operators
 
@@ -60,8 +69,51 @@ word <- "Hello"
 |Exponent ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)|`^`|
 |Integer Division|`DIV`|
 |Modulus|`MOD`|
+- be wary of rules of precedence. For example:    
+  ```
+  a <- 4 - 5 * 2    # a is equal to -6 and not -2
+  ```
 
-*Note:* _Be wary of rules of precedence. For example_:  
+## Input
+
+Input statements are written as:  
 ```
-a <- 4 - 5 * 2    # a is equal to -6 and not -2
+INPUT <variable>
+INPUT [<message>] <variable>
 ```
+For example:
+```
+INPUT number
+INPUT "Enter a word: " word
+```
+- writing a message is optional
+- the message *must* be a `STRING`
+- if the variable being used does not exist, an _UnboundLocalError_ will be thrown
+- if the variable already had a value assigned to it, it will be overwritten
+- The translator automatically handles the conversion of user input into the appropriate data type
+
+## Output
+
+Output statements are written as:
+```
+OUTPUT <expression>
+```
+For example:  
+```
+OUTPUT "Hello World!"
+```
+### Concatenation
+
+Use the `+` sign to combine two or more strings. For example:
+```
+first <- "Hello"
+second <- "World"
+
+OUTPUT first + " " + second    #Outputs 'Hello World'
+```
+
+## Comments
+Use the `#` sign to write comments
+- everything after `#` until the end of the line will be ignored by the program while compiling
+
+
