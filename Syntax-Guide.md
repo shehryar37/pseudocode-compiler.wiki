@@ -6,7 +6,10 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Implemented but not tested
 
 ## Map
-- [#Legend](legend)
+- [O Level/IGCSE](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse)
+  - [Data Types](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#data-types)
+  - [Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#variables)
+    - [Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaration)
 
 # O Level/IGCSE
 
