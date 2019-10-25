@@ -81,7 +81,7 @@ CONSTANT e <- 2.71
 |Subtraction|`-`|
 |Multiplication|`*`|
 |Division|`/`|
-|Exponent ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)|`^`|
+|Exponent ![#f03c15](https://placehold.it/15/c5f015/000000?text=+)|`^`|
 |Integer Division|`DIV`|
 |Modulus|`MOD`|
 - be wary of rules of precedence. For example:    
@@ -195,4 +195,5 @@ ENDCASE
 - Code within `[` and `]` is optional
 - `<statement(s)>` will be executed only if its respective `<value>` satisfies `<expression>` and if no other `<value>` in the selection before it satisfied it
 - if no `<value>` satisfies `<expression>` then the `<statement(s)` in the `OTHERWISE` block (if any) will be executed
-- 
+- `<range_start>` and `<range_end>` values can only be of type `INTEGER`, `BOOLEAN` and `REAL` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+- `<range_start> .. <range_end>` includes values from `<range_start>` to `<range_end>` *inclusive* 
