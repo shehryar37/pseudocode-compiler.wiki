@@ -21,6 +21,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
     - [IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
     - [CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
   - [Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
+  - [Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
 
 # O Level/IGCSE
 
@@ -203,7 +204,7 @@ ENDCASE
 
 ## Iteration
 
-### Count-controlled loops
+### Count-Controlled Loops
 Controlled loops are written as follows:
 ```python
 FOR <variable> <- <start> TO <end> [STEP <i>]
