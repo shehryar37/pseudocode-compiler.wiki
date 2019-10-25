@@ -25,11 +25,12 @@ The following covers all syntax knowledge required to write pseudocode as per CA
     - [Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
     - [Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
   - [1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
-    - [Creating 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#creating-1d-arrays)
+    - [Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
+    - [Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
     - [Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
   - O Level/IGCSE Sample Programs(https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
  
--[AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
+- [AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
   - [2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2d-arrays)
      - [Creating 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#creating-2d-arrays)
      - [Accessing 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-2d-arrays)
@@ -266,4 +267,33 @@ UNTIL userInput = "N"
 - the loop will run at least once
 - any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
 
-## Arrays
+## Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
+
+### Declaring 1D Arrays 
+A 1D array declaration is written as:
+```python
+DECLARE <arrayIdentifier> : ARRAY[<lower_bound> : <upper_bound>] OF <data_type>
+```
+For example:
+```python
+DECLARE numbers : ARRAY[1:10] OF INTEGER
+DECLARE vowels : ARRAY[1:5] OF CHAR
+```
+- indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` *inclusive*
+- `<lower_bound> must be smaller than `<upper_bound>`
+
+### Assigning To 1D Arrays:
+A 1D array declaration is written as:
+```python
+<array_name>[<index>] <- <expression>
+```
+or
+```python
+<array_name> <- [<array>]
+```
+For example:
+```python
+numbers[3] <- 10
+vowels <- ["a", "e", "i", "o", "u"]
+```
+- the data type of all indexes in one array *must* be the same
