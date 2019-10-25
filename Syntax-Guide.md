@@ -167,6 +167,6 @@ ELSE
 ENDIF
 ```
 - Code within `[` and `]` is optional
-- `<statement(s)>` will be executed only if its respective `<boolean expression>` returns `TRUE` and if no other `boolean expression` in the selection before it returned `TRUE`
+- `<statement(s)>` will be executed only if its respective `<boolean expression>` returns `TRUE` and if no other `<boolean expression>` in the selection before it returned `TRUE`
 -  if no `<boolean expression`> returns true, `<statement(s)` in the `ELSE` block will be executed
 
