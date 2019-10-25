@@ -213,7 +213,7 @@ ENDCASE
 - `<statement(s)>` will be executed only if its respective `<value>` satisfies `<expression>` and if no other `<value>` in the selection before it satisfied it
 - if no `<value>` satisfies `<expression>` then the `<statement(s)` in the `OTHERWISE` block (if any) will be executed
 - `<range_start>` and `<range_end>` values can only be of type `INTEGER`, `BOOLEAN` and `REAL` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
-- `<range_start> .. <range_end>` includes values from `<range_start>` to `<range_end>` *inclusive* 
+- `<range_start> .. <range_end>` includes values from `<range_start>` to `<range_end>` **inclusive** 
 
 ## Iteration
 
@@ -230,9 +230,9 @@ FOR i <- 1 TO 10 STEP 2
   OUTPUT i ^ 2             # Outputs 1, 9, 25, 49, 81
 ENDFOR
 ```
-- `<variable>` *must* be declared before being used as a control variable
-- `<variable>` *can* be manipulated within `<statement(s)>`
-- the loop will run until `<variable>` is greater than or equal to `<end>` *before* being incremented or decremented by `<step>`
+- `<variable>` **must** be declared before being used as a control variable
+- `<variable>` **can** be manipulated within `<statement(s)>`
+- the loop will run until `<variable>` is greater than or equal to `<end>` **before** being incremented or decremented by `<step>`
 
 ### Pre-Condition Loops
 Pre-condition loops are written as follows:
@@ -247,7 +247,7 @@ WHILE userInput = "Y"
   # Keep doing something
 ENDWHILE
 ```
-- will continue looping *while* `<boolean expression>` is `TRUE`
+- will continue looping **while** `<boolean expression>` is `TRUE`
 - any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
 
 ### Post-Condition Loops
@@ -263,7 +263,7 @@ REPEAT
   # Keep doing something
 UNTIL userInput = "N"
 ```
-- will continue looping *until* `<boolean expression>` is `TRUE`
+- will continue looping **until** `<boolean expression>` is `TRUE`
 - the loop will run at least once
 - any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
 
@@ -279,7 +279,7 @@ For example:
 DECLARE numbers : ARRAY[1:10] OF INTEGER
 DECLARE vowels : ARRAY[1:5] OF CHAR
 ```
-- indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` *inclusive*
+- indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
 - `<lower_bound> must be smaller than `<upper_bound>`
 
 ### Assigning To 1D Arrays:
@@ -296,6 +296,6 @@ For example:
 numbers[3] <- 10
 vowels <- ["a", "e", "i", "o", "u"]
 ```
-- the data type of all indexes in one array *must* be the same
+- the data type of all indexes in one array **must** be the same
 
 ## O Level/IGCSE Sample Programs 
