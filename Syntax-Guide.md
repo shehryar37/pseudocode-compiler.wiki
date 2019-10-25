@@ -21,7 +21,19 @@ The following covers all syntax knowledge required to write pseudocode as per CA
     - [IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
     - [CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
   - [Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
-  - [Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
+    - [Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
+    - [Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
+    - [Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
+  - [1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
+    - [Creating 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#creating-1d-arrays)
+    - [Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
+  - O Level/IGCSE Sample Programs(https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
+ 
+-[AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
+  - [2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2d-arrays)
+     - [Creating 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#creating-2d-arrays)
+     - [Accessing 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-2d-arrays)
+   - [Built-in Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#built-in-functions)
 
 # O Level/IGCSE
 
@@ -220,3 +232,38 @@ ENDFOR
 - `<variable>` *must* be declared before being used as a control variable
 - `<variable>` *can* be manipulated within `<statement(s)>`
 - the loop will run until `<variable>` is greater than or equal to `<end>` *before* being incremented or decremented by `<step>`
+
+### Pre-Condition Loops
+Pre-condition loops are written as follows:
+```python
+WHILE <boolean expression>
+  <statement(s)>
+ENDWHILE
+```
+For example:
+```python
+WHILE userInput = "Y"
+  # Keep doing something
+ENDWHILE
+```
+- will continue looping *while* `<boolean expression>` is `TRUE`
+- any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
+
+### Post-Condition Loops
+Post-condition loops are written as follows:
+```python
+REPEAT 
+  <statement(s)>
+UNTIL <boolean expression>
+```
+For example:
+```python
+REPEAT 
+  # Keep doing something
+UNTIL userInput = "N"
+```
+- will continue looping *until* `<boolean expression>` is `TRUE`
+- the loop will run at least once
+- any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
+
+## Arrays
