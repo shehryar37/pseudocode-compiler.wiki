@@ -63,6 +63,10 @@ For example:
 DECLARE number : INTEGER
 DECLARE word : STRING
 ```
+- multiple variables can be declared on the same line by separating the `<identifier>`s by a comma. For example:
+  ```python
+  DECLARE i, j, k : INTEGER
+  ```
 
 ### Assignment
 
