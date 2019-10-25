@@ -16,6 +16,8 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
   - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
   - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
+  - [Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
+    - [IF..THEN Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#ifthen-statements)
 
 # O Level/IGCSE
 
