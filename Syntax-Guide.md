@@ -177,8 +177,8 @@ Case statements are written as:
 CASE OF <expression>
   <value> : <statement(s)>
   <value1> , <value2> : <statement(s)>              # Checks <expression> against all values
-  <value_start> .. <value_end> : <statement(s)>     # Checks <expression> against the range <value_start> to <value_end>
-  
+  <value_start> .. <value_end> : <statement(s)>     # Checks <expression> against the range  
+                                                    # <value_start> to <value_end>
   [OTHERWISE <statement(s)]
 ENDCASE
 ```
