@@ -10,6 +10,12 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [Data Types](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#data-types)
   - [Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#variables)
     - [Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaration)
+    - [Assignment](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assignment)
+    - [Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#constants)
+    - [Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arithmetic-operators)
+    - [Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
+    - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
+    - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
 
 # O Level/IGCSE
 
@@ -123,7 +129,7 @@ OUTPUT first + " " + second    # Outputs 'Hello World'
 Use the `#` sign to write comments
 - everything after `#` until the end of the line will be ignored by the program while compiling
 
-## Boolean Expressions
+## Boolean Operators
 |Operation|Pseudocode|
 |:--------|:--------:|
 |Equal|`=`|
