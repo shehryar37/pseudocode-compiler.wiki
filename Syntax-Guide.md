@@ -15,10 +15,12 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arithmetic-operators)
   - [Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
   - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
+  - [Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#concatenation)
   - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
   - [Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
     - [IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
     - [CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
+  - [Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
 
 # O Level/IGCSE
 
@@ -117,6 +119,7 @@ For example:
 ```
 OUTPUT "Hello World!"
 ```
+- the output from an `OUTPUT` statement always begins from the next line
 ### Concatenation
 
 Use the `+` sign to combine two or more strings. For example:
@@ -197,3 +200,18 @@ ENDCASE
 - if no `<value>` satisfies `<expression>` then the `<statement(s)` in the `OTHERWISE` block (if any) will be executed
 - `<range_start>` and `<range_end>` values can only be of type `INTEGER`, `BOOLEAN` and `REAL` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 - `<range_start> .. <range_end>` includes values from `<range_start>` to `<range_end>` *inclusive* 
+
+## Iteration
+
+### Count-controlled loops
+Controlled loops are written as follows:
+```
+FOR <variable> <- <start> TO <end> [STEP <i>]
+  <statement(s)>
+ENDFOR
+```
+For example:
+```
+FOR i <- 1 TO 10 STEP 2
+  OUTPUT i ^ 2             # Outputs 1, 9, 25, 49, 81
+ENDFOR
