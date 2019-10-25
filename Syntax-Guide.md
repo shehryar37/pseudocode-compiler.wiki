@@ -73,6 +73,7 @@ CONSTANT e <- 2.71
   ```
   a <- 4 - 5 * 2    # a is equal to -6 and not -2
   ```
+- `DIV` and `MOD` have the highest precedence
 
 ## Input
 
