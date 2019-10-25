@@ -11,11 +11,11 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#variables)
     - [Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaration)
     - [Assignment](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assignment)
-    - [Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#constants)
-    - [Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arithmetic-operators)
-    - [Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
-    - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
-    - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
+  - [Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#constants)
+  - [Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arithmetic-operators)
+  - [Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
+  - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
+  - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
 
 # O Level/IGCSE
 
@@ -99,9 +99,8 @@ For example:
 INPUT number
 INPUT "Enter a word: " word
 ```
-- writing a message is optional
-- the message *must* be a `STRING`
-- if the variable being used does not exist, an _UnboundLocalError_ will be thrown
+- Code within `[` and `]` is optional
+- `<message>` *must* be of type `STRING`
 - if the variable already had a value assigned to it, it will be overwritten
 - The translator automatically handles the conversion of user input into the appropriate data type
 
@@ -139,6 +138,33 @@ Use the `#` sign to write comments
 |Greater than or equal to|`>=`|
 |Less than or equal to|`<=`|
 - `=>` and `=<` can be used interchangeably with `>=` and `<=` respectively
-- boolean expressions will result in `BOOLEAN` values(`TRUE` or `FALSE`)
+- boolean expressions will result in `BOOLEAN` values: `TRUE` and `FALSE`
 
+## Selection
+
+### IF..THEN Statements
+Selection statements are written as:  
+```
+IF <boolean expression> THEN
+  <statement(s)>
+[ELSE IF <boolean expression> THEN
+  <statement(s)>
+ELSE
+  <statement(s)>
+]
+ENDIF
+```
+For example:
+```
+IF number > 0 THEN
+  OUTPUT "The number is positive"
+ELSEIF number < 0 THEN
+  OUTPUT "The number is negative"
+ELSE
+  OUTPUT "The number is zero"
+ENDIF
+```
+- Code within `[` and `]` is optional
+- `<statement(s)>` will be executed only if its respective `<boolean expression>` returns `TRUE` and if no other `boolean expression` in the selection before it returned `TRUE`
+-  if no `<boolean expression`> returns true, `<statement(s)` in the `ELSE` block will be executed
 
