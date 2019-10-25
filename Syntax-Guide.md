@@ -41,7 +41,7 @@ Pseudo supports six(currently four) built-in data types:
 ### Declaration
 
 Variable declarations are written as:  
-```
+```python
 DECLARE <identifier> : <dataType>
 ```
 For example:  
