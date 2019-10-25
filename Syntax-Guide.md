@@ -25,7 +25,7 @@ Programming is a very powerful tool that allows you to solve complex problems by
 
 ## Data Types
 
-Pseudo supports four built-in data types:
+Pseudo supports six(currently four) built-in data types:
 - `INTEGER`
 - `REAL`
 - `STRING`
