@@ -87,7 +87,7 @@ CONSTANT e <- 2.71
 |Integer Division|`DIV`|
 |Modulus|`MOD`|
 - be wary of rules of precedence. For example:    
-  ```
+  ```python
   a <- 4 - 5 * 2    # a is equal to -6 and not -2
   ```
 - `DIV` and `MOD` have the highest precedence
@@ -215,3 +215,7 @@ For example:
 FOR i <- 1 TO 10 STEP 2
   OUTPUT i ^ 2             # Outputs 1, 9, 25, 49, 81
 ENDFOR
+```
+- `<variable>` *must* be declared before being used as a control variable
+- `<variable>` *can* be manipulated within `<statement(s)>`
+- the loop will run until `<variable>` is greater than or equal to `<end>` *before* being incremented or decremented by `<step>`
