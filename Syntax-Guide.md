@@ -17,7 +17,8 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
   - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
   - [Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
-    - [IF..THEN Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#ifthen-statements)
+    - [IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
+    - [CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
 
 # O Level/IGCSE
 
@@ -144,7 +145,7 @@ Use the `#` sign to write comments
 
 ## Selection
 
-### IF..THEN Statements
+### IF Statements
 Selection statements are written as:  
 ```
 IF <boolean expression> THEN
@@ -170,3 +171,28 @@ ENDIF
 - `<statement(s)>` will be executed only if its respective `<boolean expression>` returns `TRUE` and if no other `<boolean expression>` in the selection before it returned `TRUE`
 -  if no `<boolean expression`> returns true, `<statement(s)` in the `ELSE` block will be executed
 
+### CASE Statements
+Case statements are written as:  
+```
+CASE OF <expression>
+  <value> : <statement(s)>
+  <value1> , <value2> : <statement(s)>              # Checks <expression> against all values
+  <value_start> .. <value_end> : <statement(s)>     # Checks <expression> against the range <value_start> to <value_end>
+  
+  [OTHERWISE <statement(s)]
+ENDCASE
+```
+For example:
+```
+CASE OF number
+  10 : OUTPUT "Number is 10"
+  2, 4, 6, 8, 10 : OUTPUT "Number is even but less than 10"
+  11 .. 20 : OUTPUT "Number is between 11 and 20"
+  
+  OTHERWISE OUTPUT "Number is not in range"
+ENDCASE
+```
+- Code within `[` and `]` is optional
+- `<statement(s)>` will be executed only if its respective `<value>` satisfies `<expression>` and if no other `<value>` in the selection before it satisfied it
+- if no `<value>` satisfies `<expression>` then the `<statement(s)` in the `OTHERWISE` block (if any) will be executed
+- 
