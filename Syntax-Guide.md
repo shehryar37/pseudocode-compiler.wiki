@@ -45,7 +45,7 @@ Variable declarations are written as:
 DECLARE <identifier> : <dataType>
 ```
 For example:  
-```
+```python
 DECLARE number : INTEGER
 DECLARE word : STRING
 ```
@@ -53,11 +53,11 @@ DECLARE word : STRING
 ### Assignment
 
 Variable assignments are written as:
-```
+```python
 <identifier> <- <expression>
 ```
 For example:
-```
+```python
 number <- 10
 word <- "Hello"
 ```
@@ -67,11 +67,11 @@ word <- "Hello"
 ## Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 Constant declarations are written as:  
-```
+```python
 CONSTANT <identifier> <- <expression>
 ```
 For example:
-```
+```python
 CONSTANT e <- 2.71
 ```
 
@@ -95,12 +95,12 @@ CONSTANT e <- 2.71
 ## Input
 
 Input statements are written as:  
-```
+```python
 INPUT <variable>
 INPUT [<message>] <variable>
 ```
 For example:
-```
+```python
 INPUT number
 INPUT "Enter a word: " word
 ```
@@ -112,18 +112,18 @@ INPUT "Enter a word: " word
 ## Output
 
 Output statements are written as:
-```
+```python
 OUTPUT <expression>
 ```
 For example:  
-```
+```python
 OUTPUT "Hello World!"
 ```
 - the output from an `OUTPUT` statement always begins from the next line
 ### Concatenation
 
 Use the `+` sign to combine two or more strings. For example:
-```
+```python
 first <- "Hello"
 second <- "World"
 
@@ -150,7 +150,7 @@ Use the `#` sign to write comments
 
 ### IF Statements
 Selection statements are written as:  
-```
+```python
 IF <boolean expression> THEN
   <statement(s)>
 [ELSE IF <boolean expression> THEN
@@ -161,7 +161,7 @@ ELSE
 ENDIF
 ```
 For example:
-```
+```python
 IF number > 0 THEN
   OUTPUT "The number is positive"
 ELSEIF number < 0 THEN
@@ -176,7 +176,7 @@ ENDIF
 
 ### CASE Statements
 Case statements are written as:  
-```
+```python
 CASE OF <expression>
   <value> : <statement(s)>
   <value1> , <value2> : <statement(s)>             # Checks <expression> against all values
@@ -186,7 +186,7 @@ CASE OF <expression>
 ENDCASE
 ```
 For example:
-```
+```python
 CASE OF number
   10 : OUTPUT "Number is 10"
   2, 4, 6, 8, 10 : OUTPUT "Number is even but less than 10"
@@ -205,13 +205,13 @@ ENDCASE
 
 ### Count-controlled loops
 Controlled loops are written as follows:
-```
+```python
 FOR <variable> <- <start> TO <end> [STEP <i>]
   <statement(s)>
 ENDFOR
 ```
 For example:
-```
+```python
 FOR i <- 1 TO 10 STEP 2
   OUTPUT i ^ 2             # Outputs 1, 9, 25, 49, 81
 ENDFOR
