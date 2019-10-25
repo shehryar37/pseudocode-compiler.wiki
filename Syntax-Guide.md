@@ -28,7 +28,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
     - [Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
     - [Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
     - [Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
-  - O Level/IGCSE Sample Programs(https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
+  - [O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
  
 - [AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
   - [2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2d-arrays)
@@ -119,7 +119,7 @@ INPUT number
 INPUT "Enter a word: " word
 ```
 - Code within `[` and `]` is optional
-- `<message>` *must* be of type `STRING`
+- `<message>` **must** be of type `STRING`
 - if the variable already had a value assigned to it, it will be overwritten
 - The translator automatically handles the conversion of user input into the appropriate data type
 
@@ -297,3 +297,5 @@ numbers[3] <- 10
 vowels <- ["a", "e", "i", "o", "u"]
 ```
 - the data type of all indexes in one array *must* be the same
+
+## O Level/IGCSE Sample Programs 
