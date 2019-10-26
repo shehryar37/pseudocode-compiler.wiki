@@ -6,7 +6,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Implemented but not tested
 
 ## Map
-- [1. O Level/IGCSE](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse)
+- [1. O Level/IGCSE](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1-o-leveligcse)
   - [1.1 Data Types](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#data-types)
   - [1.2 Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#variables)
     - [1.2.1 Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaration)
@@ -16,19 +16,20 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [1.5 Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
   - [1.6 Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
   - [1.7 Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#concatenation)
-  - [1.8 Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
-  - [1.9 Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
-    - [1.9.1 IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
-    - [1.9.2 CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
-  - [1.10 Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
-    - [1.10.1 Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
-    - [1.10.2 Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
-    - [1.10.3 Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
-  - [1.11 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
+  - [1.8 Boolean Operations](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operations)
+  - [1.9 Logical Operations](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#logical-operations)
+  - [1.10 Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
+    - [1.10.1 IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
+    - [1.10.2 CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
+  - [1.11 Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
+    - [1.11.1 Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
+    - [1.11.2 Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
+    - [1.11.3 Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
+  - [1.12 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
     - [1.11.1 Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
-    - [1.11.2 Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
-    - [1.11.3 Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
-  - [Appendix 1: O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
+    - [1.12.2 Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
+    - [1.12.3 Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
+  - [Appendix A: O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
  
 - [AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
   - [2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2d-arrays)
@@ -43,7 +44,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 
 Programming is a very powerful tool that allows you to solve complex problems by breaking them down into smaller pieces. Moreover, your code can be run multiple times with different inputs, saving you time in the long run. Now let's get into it!
 
-## Data Types
+## 1.1 Data Types
 
 Pseudo supports six(currently four) built-in data types:
 - `INTEGER`
@@ -53,9 +54,9 @@ Pseudo supports six(currently four) built-in data types:
 - `CHAR` ![#f03c15](https://placehold.it/15/c5f015/000000?text=+)
 - `DATE` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-## Variables
+## 1.2 Variables
 
-### Declaration
+### 1.2.1 Declaration
 
 Variable declarations are written as:  
 ```python
@@ -71,7 +72,7 @@ DECLARE word : STRING
   DECLARE i, j, k : INTEGER
   ```
 
-### Assignment
+### 1.2.2 Assignment
 
 Variable assignments are written as:
 ```python
@@ -85,7 +86,7 @@ word <- "Hello"
 - it is not possible to declare a variable and assign to it on the same line  
 - enclose expressions of data type `STRING` and `CHAR` within double quotes
 
-## Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## 1.3 Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 Constant declarations are written as:  
 ```python
@@ -96,9 +97,9 @@ For example:
 CONSTANT e <- 2.71
 ```
 
-## Arithmetic Operators
+## 1.4 Arithmetic Operators
 
-|Operation|Pseudocode|
+|Operator|Pseudocode|
 |:--------|:--------:|
 |Addition|`+`|
 |Subtraction|`-`|
@@ -113,7 +114,7 @@ CONSTANT e <- 2.71
   ```
 - `DIV` and `MOD` have the highest precedence
 
-## Input
+## 1.5 Input
 
 Input statements are written as:  
 ```python
@@ -130,7 +131,7 @@ INPUT "Enter a word: " word
 - if the variable already had a value assigned to it, it will be overwritten
 - The translator automatically handles the conversion of user input into the appropriate data type
 
-## Output
+## 1.6 Output
 
 Output statements are written as:
 ```python
@@ -151,11 +152,11 @@ second <- "World"
 OUTPUT first + " " + second    # Outputs 'Hello World'
 ```
 
-## Comments
+## 1.7 Comments
 Use the `#` sign to write comments
 - everything after `#` until the end of the line will be ignored by the program while compiling
 
-## Boolean Operators
+## 1.8 Boolean Operations
 |Operation|Pseudocode|
 |:--------|:--------:|
 |Equal|`=`|
@@ -167,9 +168,23 @@ Use the `#` sign to write comments
 - `=>` and `=<` can be used interchangeably with `>=` and `<=` respectively
 - boolean expressions will result in `BOOLEAN` values: `TRUE` and `FALSE`
 
-## Selection
+## 1.9 Logical Operations
+|Pseudocode|Description|
+|:--------|:---------|
+|`AND`|Returns `TRUE` if both conditions return `TRUE`|
+|`OR`|Returns `TRUE` if either condition returns `TRUE`|
+|`NOT`|Returns `TRUE` if condition returns `FALSE` and `FALSE` if the condition returns `TRUE`|
+For example
+```python
+1 = 1 AND "HELLO" = "hello"      # TRUE AND FALSE returns FALSE
+1 = 1 OR "HELLO" = "hello"       # TRUE OR FALSE returns TRUE
+NOT(1 = 1 OR "HELLO" = "hello")  # TRUE OR FALSE is TRUE. NOT TRUE returns FALSE  
+```
+For a more practical example, view [this program](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#leap-year) 
 
-### IF Statements
+## 1.10 Selection
+
+### 1.10.1 IF Statements
 Selection statements are written as:  
 ```python
 IF <boolean expression> THEN
@@ -195,7 +210,7 @@ ENDIF
 - `<statement(s)>` will be executed only if its respective `<boolean expression>` returns `TRUE` and if no other `<boolean expression>` in the selection before it returned `TRUE`
 -  if no `<boolean expression`> returns true, `<statement(s)` in the `ELSE` block will be executed
 
-### CASE Statements
+### 1.10.2 CASE Statements
 Case statements are written as:  
 ```python
 CASE OF <expression>
@@ -222,9 +237,9 @@ ENDCASE
 - `<range_start>` and `<range_end>` values can only be of type `INTEGER`, `BOOLEAN` and `REAL` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 - `<range_start> .. <range_end>` includes values from `<range_start>` to `<range_end>` **inclusive** 
 
-## Iteration
+## 1.11 Iteration
 
-### Count-Controlled Loops
+### 1.11.1 Count-Controlled Loops
 Controlled loops are written as follows:
 ```python
 FOR <variable> <- <start> TO <end> [STEP <i>]
@@ -241,7 +256,7 @@ ENDFOR
 - `<variable>` **can** be manipulated within `<statement(s)>`
 - the loop will run until `<variable>` is greater than or equal to `<end>` **before** being incremented or decremented by `<step>`
 
-### Pre-Condition Loops
+### 1.11.2 Pre-Condition Loops
 Pre-condition loops are written as follows:
 ```python
 WHILE <boolean expression>
@@ -257,7 +272,7 @@ ENDWHILE
 - will continue looping **while** `<boolean expression>` is `TRUE`
 - any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
 
-### Post-Condition Loops
+### 1.11.3 Post-Condition Loops
 Post-condition loops are written as follows:
 ```python
 REPEAT 
@@ -274,9 +289,9 @@ UNTIL userInput = "N"
 - the loop will run at least once
 - any variables used within `<boolean expression`> must be declared and assigned before the program reaches that condition
 
-## Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
+## 1.12 Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 
-### Declaring 1D Arrays 
+### 1.12.1 Declaring 1D Arrays 
 1D array declarations are written as:
 ```python
 DECLARE <arrayIdentifier> : ARRAY[<lower_bound> : <upper_bound>] OF <data_type>
@@ -289,7 +304,7 @@ DECLARE vowels : ARRAY[1:5] OF CHAR
 - indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
 - `<lower_bound> must be smaller than `<upper_bound>`
 
-### Assigning To 1D Arrays
+### 1.12.2 Assigning To 1D Arrays
 A 1D array declaration is written as:
 ```python
 <array_name>[<index>] <- <expression>
@@ -305,7 +320,7 @@ vowels <- ["a", "e", "i", "o", "u"]
 ```
 - the data type of all indexes in one array **must** be the same
 
-## O Level/IGCSE Sample Programs  
+## Appendix A: Sample Programs  
 
 ### Leap year
 ```python
