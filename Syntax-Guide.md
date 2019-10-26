@@ -17,7 +17,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
   - [1.6 Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
   - [1.7 Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#concatenation)
   - [1.8 Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
-  - [1.9Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
+  - [1.9 Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
     - [1.9.1 IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
     - [1.9.2 CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
   - [1.10 Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
@@ -39,7 +39,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
    - [Built-in Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#built-in-functions)
      - [String Manipulation Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#string-manipulation-functions)
 
-# O Level/IGCSE
+# 1. O Level/IGCSE
 
 Programming is a very powerful tool that allows you to solve complex problems by breaking them down into smaller pieces. Moreover, your code can be run multiple times with different inputs, saving you time in the long run. Now let's get into it!
 
