@@ -26,9 +26,8 @@ The following covers all syntax knowledge required to write pseudocode as per CA
     - [1.11.2 Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
     - [1.11.3 Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
   - [1.12 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
-    - [1.11.1 Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
+    - [1.12.1 Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
     - [1.12.2 Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
-    - [1.12.3 Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
   - [Appendix A: O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
  
 - [AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
@@ -319,6 +318,7 @@ numbers[3] <- 10
 vowels <- ["a", "e", "i", "o", "u"]
 ```
 - the data type of all indexes in one array **must** be the same
+For a more practical example view [this program](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#fibonacci-sequence) 
 
 ## Appendix A: Sample Programs  
 
