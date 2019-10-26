@@ -302,4 +302,24 @@ vowels <- ["a", "e", "i", "o", "u"]
 ```
 - the data type of all indexes in one array **must** be the same
 
-## O Level/IGCSE Sample Programs 
+## O Level/IGCSE Sample Programs  
+
+### Prime Numbers
+```python
+DECLARE i, j : INTEGER
+DECLARE flag : BOOLEAN
+
+FOR i <- 1 TO 100
+  flag <- TRUE
+  FOR j <- 2 TO i / 2
+    IF i MOD j = 0 THEN
+      flag <- FALSE
+    ENDIF
+  ENDFOR
+
+  IF flag = TRUE THEN
+    OUTPUT i
+  ENDIF
+ENDFOR
+
+```
