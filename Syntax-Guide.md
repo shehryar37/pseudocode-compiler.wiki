@@ -286,7 +286,7 @@ vowels <- ["a", "e", "i", "o", "u"]
 - the data type of all indexes in one array **must** be the same
 For a more practical example view [this program](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#fibonacci-sequence) 
 
-## Appendix A: Sample Programs  
+## Appendix A
 
 ### Leap year
 ```python
