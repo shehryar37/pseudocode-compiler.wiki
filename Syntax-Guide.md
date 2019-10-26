@@ -306,15 +306,13 @@ vowels <- ["a", "e", "i", "o", "u"]
 
 ### Leap year
 ```python
-# Input a year from the user
-
 DECLARE year : INTEGER
 
 INPUT "Enter a year: " year
 
 # A year is a leap year if it is divisible by 4 or 2000 but not by 100
 
-IF (year MOD 4 = 0 OR year MOD 2000 = 0) AND year MOD 100 <> 0 THEN
+IF (year MOD 4 = 0 AND year MOD 100 <> 0) OR year MOD 2000 = 0 THEN
   OUTPUT "Leap year"
 ELSE
   OUTPUT "Not a leap year"
@@ -337,5 +335,24 @@ FOR i <- 1 TO 100
   IF flag = TRUE THEN
     OUTPUT i
   ENDIF
+ENDFOR
+```
+
+### Fibonacci Sequence
+```python
+DECLARE numbers : ARRAY[1:10] OF INTEGER
+DECLARE i : INTEGER
+
+numbers[1] <- 0
+numbers[2] <- 1
+
+# Each number is the sum of the previous two numbers in the sequence
+
+FOR i <- 3 TO 10
+  numbers[i] <- numbers[i - 1] + numbers[i - 2]
+ENDFOR
+
+FOR i <- 1 TO 10
+  OUTPUT numbers[i]
 ENDFOR
 ```
