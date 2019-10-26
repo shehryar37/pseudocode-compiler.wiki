@@ -4,7 +4,7 @@
 - [1.02 Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#102-variables)
   - [1.02.1 Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1021-declaration)
   - [1.02.2 Assignment](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1022-assignment)
-- [1.03 Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#103-constants)
+- [1.03 Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#103-constants-)
 - [1.04 Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#104-arithmetic-operators)
 - [1.05 Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#105-input)
 - [1.06 Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#106-output)
