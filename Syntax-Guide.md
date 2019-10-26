@@ -304,6 +304,23 @@ vowels <- ["a", "e", "i", "o", "u"]
 
 ## O Level/IGCSE Sample Programs  
 
+### Leap year
+```python
+# Input a year from the user
+
+DECLARE year : INTEGER
+
+INPUT "Enter a year: " year
+
+# A year is a leap year if it is divisible by 4 or 2000 but not by 100
+
+IF (year MOD 4 = 0 OR year MOD 2000 = 0) AND year MOD 100 <> 0 THEN
+  OUTPUT "Leap year"
+ELSE
+  OUTPUT "Not a leap year"
+ENDIF
+```
+
 ### Prime Numbers
 ```python
 DECLARE i, j : INTEGER
@@ -321,5 +338,4 @@ FOR i <- 1 TO 100
     OUTPUT i
   ENDIF
 ENDFOR
-
 ```
