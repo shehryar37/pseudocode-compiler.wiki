@@ -5,11 +5,11 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) To be implemented  
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Implemented but not tested
 
-# 1. O Level/IGCSE
+# 1 O Level/IGCSE
 
 Programming is a very powerful tool that allows you to solve complex problems by breaking them down into smaller pieces. Moreover, your code can be run multiple times with different inputs, saving you time in the long run. Now let's get into it!
 
-## 1.1 Data Types
+## 1.01 Data Types
 
 Pseudo supports six(currently four) built-in data types:
 - `INTEGER`
@@ -19,9 +19,9 @@ Pseudo supports six(currently four) built-in data types:
 - `CHAR` ![#f03c15](https://placehold.it/15/c5f015/000000?text=+)
 - `DATE` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
-## 1.2 Variables
+## 1.02 Variables
 
-### 1.2.1 Declaration
+### 1.02.1 Declaration
 
 Variable declarations are written as:  
 ```python
@@ -37,7 +37,7 @@ DECLARE word : STRING
   DECLARE i, j, k : INTEGER
   ```
 
-### 1.2.2 Assignment
+### 1.02.2 Assignment
 
 Variable assignments are written as:
 ```python
@@ -51,7 +51,7 @@ word <- "Hello"
 - it is not possible to declare a variable and assign to it on the same line  
 - enclose expressions of data type `STRING` and `CHAR` within double quotes
 
-## 1.3 Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## 1.03 Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 Constant declarations are written as:  
 ```python
@@ -62,7 +62,7 @@ For example:
 CONSTANT e <- 2.71
 ```
 
-## 1.4 Arithmetic Operators
+## 1.04 Arithmetic Operators
 
 |Operator|Pseudocode|
 |:--------|:--------:|
@@ -79,7 +79,7 @@ CONSTANT e <- 2.71
   ```
 - `DIV` and `MOD` have the highest precedence
 
-## 1.5 Input
+## 1.05 Input
 
 Input statements are written as:  
 ```python
@@ -96,7 +96,7 @@ INPUT "Enter a word: " word
 - if the variable already had a value assigned to it, it will be overwritten
 - The translator automatically handles the conversion of user input into the appropriate data type
 
-## 1.6 Output
+## 1.06 Output
 
 Output statements are written as:
 ```python
@@ -117,11 +117,11 @@ second <- "World"
 OUTPUT first + " " + second    # Outputs 'Hello World'
 ```
 
-## 1.7 Comments
+## 1.07 Comments
 Use the `#` sign to write comments
 - everything after `#` until the end of the line will be ignored by the program while compiling
 
-## 1.8 Boolean Operations
+## 1.08 Boolean Operations
 |Operation|Pseudocode|
 |:--------|:--------:|
 |Equal|`=`|
@@ -133,7 +133,7 @@ Use the `#` sign to write comments
 - `=>` and `=<` can be used interchangeably with `>=` and `<=` respectively
 - boolean expressions will result in `BOOLEAN` values: `TRUE` and `FALSE`
 
-## 1.9 Logical Operations
+## 1.09 Logical Operations
 |Pseudocode|Description|
 |:--------|:---------|
 |`AND`|Returns `TRUE` if both conditions return `TRUE`|
@@ -341,7 +341,7 @@ FOR i <- 1 TO 10
 ENDFOR
 ```
 
-# AS Level
+# 2. AS Level
 
 ## 2D Arrays
 
