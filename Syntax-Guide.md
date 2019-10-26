@@ -5,40 +5,6 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) To be implemented  
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Implemented but not tested
 
-## Map
-- [1. O Level/IGCSE](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1-o-leveligcse)
-  - [1.1 Data Types](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#11-data-types)
-  - [1.2 Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#12-variables)
-    - [1.2.1 Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#121-declaration)
-    - [1.2.2 Assignment](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#122-assignment)
-  - [1.3 Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#13-constants)
-  - [1.4 Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#14-arithmetic-operators)
-  - [1.5 Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#15-input)
-  - [1.6 Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#16-output)
-  - [1.7 Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#17-concatenation)
-  - [1.8 Boolean Operations](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#18-boolean-operations)
-  - [1.9 Logical Operations](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#19-logical-operations)
-  - [1.10 Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#110-selection)
-    - [1.10.1 IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1101-if-statements)
-    - [1.10.2 CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1102-case-statements)
-  - [1.11 Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
-    - [1.11.1 Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1111-count-controlled-loops)
-    - [1.11.2 Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1112-pre-condition-loops)
-    - [1.11.3 Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1113-post-condition-loops)
-  - [1.12 Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arrays)
-    - [1.12.1 Declaring Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#112-declaring-arrays)
-    - [1.12.2 Assigning to Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1122-assigning-to-arrays)
-  - [Appendix A: O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#appendix-a-o-leveligcse-sample-programs)
- 
-- [AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
-  - [2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2d-arrays)
-     - [Creating 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#creating-2d-arrays)
-     - [Accessing 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-2d-arrays)
-   - [Text Files](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#text-files)
-   - [Writing to Text Files](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#text-files)
-   - [Built-in Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#built-in-functions)
-     - [String Manipulation Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#string-manipulation-functions)
-
 # 1. O Level/IGCSE
 
 Programming is a very powerful tool that allows you to solve complex problems by breaking them down into smaller pieces. Moreover, your code can be run multiple times with different inputs, saving you time in the long run. Now let's get into it!
