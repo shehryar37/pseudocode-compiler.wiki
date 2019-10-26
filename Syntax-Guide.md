@@ -47,7 +47,7 @@ Pseudo supports six(currently four) built-in data types:
 - `REAL`
 - `STRING`
 - `BOOLEAN`
-- `CHAR` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+- `CHAR` ![#f03c15](https://placehold.it/15/c5f015/000000?text=+)
 - `DATE` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 ## Variables
