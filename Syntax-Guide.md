@@ -6,35 +6,38 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Implemented but not tested
 
 ## Map
-- [O Level/IGCSE](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse)
-  - [Data Types](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#data-types)
-  - [Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#variables)
-    - [Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaration)
-    - [Assignment](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assignment)
-  - [Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#constants)
-  - [Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arithmetic-operators)
-  - [Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
-  - [Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
-  - [Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#concatenation)
-  - [Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
-  - [Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
-    - [IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
-    - [CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
-  - [Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
-    - [Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
-    - [Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
-    - [Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
-  - [1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
-    - [Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
-    - [Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
-    - [Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
-  - [O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
+- [1. O Level/IGCSE](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse)
+  - [1.1 Data Types](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#data-types)
+  - [1.2 Variables](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#variables)
+    - [1.2.1 Declaration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaration)
+    - [1.2.2 Assignment](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assignment)
+  - [1.3 Constants](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#constants)
+  - [1.4 Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#arithmetic-operators)
+  - [1.5 Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#input)
+  - [1.6 Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#output)
+  - [1.7 Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#concatenation)
+  - [1.8 Boolean Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#boolean-operators)
+  - [1.9Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#selection)
+    - [1.9.1 IF Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#if-statements)
+    - [1.9.2 CASE Statements](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#case-statements)
+  - [1.10 Iteration](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#iteration)
+    - [1.10.1 Count-Controlled Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#count-controlled-loops)
+    - [1.10.2 Pre-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#pre-condition-loops)
+    - [1.10.3 Post-Condition Loops](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#post-condition-loops)
+  - [1.11 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#1d-arrays)
+    - [1.11.1 Declaring 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#declaring-1d-arrays)
+    - [1.11.2 Assigning to 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#assigning-to-1d-arrays)
+    - [1.11.3 Accessing 1D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-1d-arrays)
+  - [Appendix 1: O Level/IGCSE Sample Programs](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#o-leveligcse-sample-programs)
  
 - [AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#as-level)
   - [2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2d-arrays)
      - [Creating 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#creating-2d-arrays)
      - [Accessing 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#accessing-2d-arrays)
+   - [Text Files](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#text-files)
+   - [Writing to Text Files](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#text-files)
    - [Built-in Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#built-in-functions)
+     - [String Manipulation Functions](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#string-manipulation-functions)
 
 # O Level/IGCSE
 
@@ -274,7 +277,7 @@ UNTIL userInput = "N"
 ## Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 
 ### Declaring 1D Arrays 
-A 1D array declaration is written as:
+1D array declarations are written as:
 ```python
 DECLARE <arrayIdentifier> : ARRAY[<lower_bound> : <upper_bound>] OF <data_type>
 ```
@@ -286,7 +289,7 @@ DECLARE vowels : ARRAY[1:5] OF CHAR
 - indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
 - `<lower_bound> must be smaller than `<upper_bound>`
 
-### Assigning To 1D Arrays:
+### Assigning To 1D Arrays
 A 1D array declaration is written as:
 ```python
 <array_name>[<index>] <- <expression>
@@ -356,3 +359,37 @@ FOR i <- 1 TO 10
   OUTPUT numbers[i]
 ENDFOR
 ```
+
+# AS Level
+
+## 2D Arrays
+
+### Declaring 2D Arrays
+2D array declarations are written as:
+```python
+DECLARE <identifier> : ARRAY[<lower_bound_1 : <upper_bound_1>, <lower_bound_2> : <upper_bound_2>]
+  OF <data_type>
+```
+For example:
+```python
+DECLARE grid : ARRAY[1:10, 1:10] OF INTEGER
+```
+- indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
+- `<lower_bound> must be smaller than `<upper_bound>`
+### Assigning to 2D Arrays 
+2D array declarations are written as:
+```python
+<identifier>[index_1, index_2] <- <expression>
+```
+For example:
+```python
+grid[5, 5] <- 20
+```
+- the data type of all indexes in one array **must** be the same
+
+## Text Files
+
+## Built-in Functions
+
+### String Manipulation Functions
+### Miscellaneous Functions 
