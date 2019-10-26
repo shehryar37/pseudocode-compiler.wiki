@@ -36,6 +36,8 @@ DECLARE word : STRING
   ```python
   DECLARE i, j, k : INTEGER
   ```
+- all variables are case-sensitive
+- variables cannot use program-reserved keywords (such as `DECLARE`)
 
 ### 1.02.2 Assignment
 
@@ -341,11 +343,11 @@ FOR i <- 1 TO 10
 ENDFOR
 ```
 
-# 2. AS Level
+# 2 AS Level
 
-## 2D Arrays
+## 2.01 2D Arrays
 
-### Declaring 2D Arrays
+### 2.01.1 Declaring 2D Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 2D array declarations are written as:
 ```python
 DECLARE <identifier> : ARRAY[<lower_bound_1 : <upper_bound_1>, <lower_bound_2> : <upper_bound_2>]
@@ -357,7 +359,7 @@ DECLARE grid : ARRAY[1:10, 1:10] OF INTEGER
 ```
 - indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
 - `<lower_bound> must be smaller than `<upper_bound>`
-### Assigning to 2D Arrays 
+### 2.01.2 Assigning to 2D Arrays 
 2D array declarations are written as:
 ```python
 <identifier>[index_1, index_2] <- <expression>
@@ -368,9 +370,49 @@ grid[5, 5] <- 20
 ```
 - the data type of all indexes in one array **must** be the same
 
-## Text Files
+## 2.02 Text Files
 
-## Built-in Functions
+- The text file being manipulated **must** be stored in the same folder as the code manipulating it
 
-### String Manipulation Functions
-### Miscellaneous Functions 
+### 2.02.1 Writing To A Text File
+Writing to text files is performed using the following code:
+```python
+OPENFILE <file_name> FOR WRITE    # Opens a file for writing
+WRITEFILE <file_name>, <value>    # Inserts <value> into the <file_name>
+CLOSEFILE <file_name>
+```
+- if `<file_name>` does not exist then a new empty file will be created
+- if there already is data in the file then it will be overwritten (Use [append](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2023-appending-to-a-text-file) instead)
+- it is recommended to convert `<value>` into `STRING` before writing it to a file
+
+### 2.02.2 Reading From A Text File
+Reading from a file is performed using the following code
+```python
+OPENFILE <file_name> FOR READ         # Opens a file for reading
+READFILE <file_name>, <identifier>    # Reads one line from <file_name>
+CLOSEFILE <file_name>
+```
+- `<file_name>` must already exist
+- `<identifier>` must be of type `STRING`
+
+### 2.02.3 Appending To A Text File
+Appending to a file is performed using the following code
+```python
+OPENFILE <file_name> FOR APPEND # Opens a file for appending
+WRITEFILE <file_name>, <value>    # Inserts <value> into the <file_name>
+CLOSEFILE <file_name>
+```
+- it is recommended to convert `<value>` into `STRING` before writing it to a file
+
+### 2.02.4 The EOF Marker
+- EOF stands for _end-of-file_
+- returns `TRUE` when the file marker has reached the end of the file
+For example:
+```python
+OPENFILE "file.txt" FOR READ
+WHILE NOT EOF("file.txt")
+  READFILE "file.txt", text
+  OUTPUT text
+ENDWHILE
+```
+
