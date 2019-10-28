@@ -415,6 +415,7 @@ WHILE NOT EOF("file.txt")
   OUTPUT text
 ENDWHILE
 ```
+- for more information about functions [click here](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide/#203-structured-programming) 
 
 ## 2.03 Structured Programming
 
@@ -526,5 +527,5 @@ ONECHAR(ThisString : STRING, Position: INTEGER) RETURNS CHAR
 ```
 - indexing of `CHAR` in `STRING` begins at 1 
 
-
+## Appendix B
 
