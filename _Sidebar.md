@@ -8,7 +8,7 @@
 - [1.04 Arithmetic Operators](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#104-arithmetic-operators)
 - [1.05 Input](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#105-input)
 - [1.06 Output](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#106-output)
-- [1.07 Concatination](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#107-concatenation)
+- [1.07 Comments](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#107-comments)
 - [1.08 Boolean Operations](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#108-boolean-operations)
 - [1.09 Logical Operations](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#109-logical-operations)
 - [1.10 Selection](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#110-selection)
