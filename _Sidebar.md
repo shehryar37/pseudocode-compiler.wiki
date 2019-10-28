@@ -24,7 +24,7 @@
 - [Appendix A](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#appendix-a)
  
 [2 AS Level](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2-as-level)
-- [2.01 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#201-2d-arrays)
+- [2.01 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#201-2d-arrays-)
   - [2.01.1 Declaring 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2011-declaring-2d-arrays)
   - [2.01.2 Assigning to 2D Arrays](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#2012-assigning-to-2d-arrays)
 - [2.02 Text Files](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#202-text-files)
