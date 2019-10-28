@@ -416,3 +416,50 @@ WHILE NOT EOF("file.txt")
 ENDWHILE
 ```
 
+## 2.03 Structured Programming
+
+### 2.03.1 Procedures
+Procedures are written as follows:
+```python
+PROCEDURE <procedure_identifier>()
+  <statement(s)>
+ENDPROCEDURE
+```
+Procedures are called as follows:
+```python
+CALL <procedure_identifier>()
+```
+For example:
+```
+PROCEDURE OutputSquare()
+  INPUT number
+  OUTPUT number ^ 2
+ENDPROCEDURE
+
+CALL OutputSquare()
+```
+
+### 2.03.2 Functions
+Functions are written as follows:
+```python
+FUNCTION <procedure_identifier>() : <data_type>
+  <statement(s)>
+  RETURN <return_value>
+ENDFUNCTION
+```
+Functions are called as follows:
+```python
+<return_value> <- CALL <procedure_identifier>()
+```
+For example:
+```
+FUNCTION ReturnSquare() : INTEGER
+  INPUT number
+  RETURN number ^ 2
+ENDFUNCTION
+
+square <- CALL ReturnSquare()
+```
+- any code `<statements>` written after <`RETURN`> will not be executed
+
+
