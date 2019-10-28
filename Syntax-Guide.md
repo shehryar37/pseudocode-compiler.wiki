@@ -465,7 +465,7 @@ square <- CALL ReturnSquare()
 ```
 - any code `<statements>` written after `<RETURN>` will not be executed
 
-# 2.03.3 Parameters
+### 2.03.3 Parameters
 There are two types of parameters:
 - parameters by value `BYVAL`
 - parameters by reference `BYREF`
