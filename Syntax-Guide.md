@@ -418,6 +418,8 @@ ENDWHILE
 
 ## 2.03 Structured Programming
 
+- Functions and procedures **must** be defined before being called
+
 ### 2.03.1 Procedures
 Procedures are written as follows:
 ```python
@@ -430,7 +432,7 @@ Procedures are called as follows:
 CALL <procedure_identifier>()
 ```
 For example:
-```
+```python
 PROCEDURE OutputSquare()
   INPUT number
   OUTPUT number ^ 2
@@ -452,7 +454,7 @@ Functions are called as follows:
 <return_value> <- CALL <procedure_identifier>()
 ```
 For example:
-```
+```python
 FUNCTION ReturnSquare() : INTEGER
   INPUT number
   RETURN number ^ 2
@@ -460,6 +462,69 @@ ENDFUNCTION
 
 square <- CALL ReturnSquare()
 ```
-- any code `<statements>` written after <`RETURN`> will not be executed
+- any code `<statements>` written after `<RETURN>` will not be executed
+
+# 2.03.3 Parameters
+There are two types of parameters:
+- parameters by value `BYVAL`
+- parameters by reference `BYREF`
+
+Parameters are passed into procedures/functions as follows:
+```python
+PROCEDURE <procedure_identifier>(<parameter_type> <identifier> : <data_type>)
+  <statement(s)>
+ENDPROCEDURE
+```
+and
+```python
+FUNCTION <procedure_identifier>(<parameter_type> <identifier> : <data_type>) : <data_type>
+  <statement(s)>
+  RETURN <return_value>
+ENDFUNCTION
+```
+For a practical implementation of both parameter types [click here]()
+- if the identifier used for a parameter name is already declared in a scope of higher order, then the identifier for the lowest order in the scope will be used
+
+## 2.04 Built-in Functions
+The following functions can be called directly:
+```python
+# CHR(1) returns '1'
+CHR(x : INTEGER) RETURNS CHAR
+
+# ASC(A) returns 65
+ASC(ThisChar : CHAR) RETURNS INTEGER
+
+# LENGTH("Hello World") returns 11
+LENGTH(ThisString : STRING) RETURNS INTEGER
+
+# LEFT("abcde", 3) returns "abc"
+LEFT(ThisString : STRING, x : INTEGER) RETURNS STRING
+
+# RIGHT("abcde", 3) returns "cde"
+RIGHT(ThisString : STRING, x : INTEGER) RETURNS STRING
+
+# MID("abcde", 3, 2) returns "cd"
+MID(ThisString : STRING, x : INTEGER, y : INTEGER) RETURNS STRING
+
+# CONCAT ("abc", "def", "ghi") returns "abcdefghi"
+CONCAT(String1 : STRING, String2 : STRING [, String3 : STRING]) RETURNS STRING
+
+# INT(5.04) returns 5
+INT(x : REAL) RETURNS INTEGER
+
+# LCASE("A") returns "a"
+LCASE(x : CHAR) RETURNS CHAR
+
+# UCASE("a") returns "A"
+UCASE (x : CHAR) RETURNS CHAR
+
+#TOSTRING(5.04) returns "5.04"
+TOSTRING(ThisNumber : INTEGER or REAL) RETURNS STRING
+
+# ONECHAR("abcde", 3) returns c
+ONECHAR(ThisString : STRING, Position: INTEGER) RETURNS CHAR
+```
+- indexing of `CHAR` in `STRING` begins at 1 
+
 
 
