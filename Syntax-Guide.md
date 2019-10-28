@@ -345,9 +345,9 @@ ENDFOR
 
 # 2. AS Level
 
-## 2.01 2D Arrays
+## 2.01 2D Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 
-### 2.01.1 Declaring 2D Arrays ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
+### 2.01.1 Declaring 2D Arrays
 2D array declarations are written as:
 ```python
 DECLARE <identifier> : ARRAY[<lower_bound_1 : <upper_bound_1>, <lower_bound_2> : <upper_bound_2>]
