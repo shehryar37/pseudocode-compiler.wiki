@@ -5,7 +5,7 @@ The following covers all syntax knowledge required to write pseudocode as per CA
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) To be implemented  
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Implemented but not tested
 
-# 1 O Level/IGCSE
+# 1. O Level/IGCSE
 
 Programming is a very powerful tool that allows you to solve complex problems by breaking them down into smaller pieces. Moreover, your code can be run multiple times with different inputs, saving you time in the long run. Now let's get into it!
 
@@ -343,7 +343,7 @@ FOR i <- 1 TO 10
 ENDFOR
 ```
 
-# 2 AS Level
+# 2. AS Level
 
 ## 2.01 2D Arrays
 
