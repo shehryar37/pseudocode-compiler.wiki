@@ -147,6 +147,7 @@ For example
 1 = 1 OR "HELLO" = "hello"       # TRUE OR FALSE returns TRUE
 NOT(1 = 1 OR "HELLO" = "hello")  # TRUE OR FALSE is TRUE. NOT TRUE returns FALSE  
 ```
+- be wary of rules of precedence: `NOT`, `AND` and `OR`, from highest to lowest 
 For a more practical example, view [this program](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#leap-year) 
 
 ## 1.10 Selection
@@ -269,7 +270,7 @@ DECLARE numbers : ARRAY[1:10] OF INTEGER
 DECLARE vowels : ARRAY[1:5] OF CHAR
 ```
 - indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
-- `<lower_bound> must be smaller than `<upper_bound>`
+- `<lower_bound>` must be smaller than `<upper_bound>`
 
 ### 1.12.2 Assigning To Arrays
 A 1D array declaration is written as:
@@ -358,7 +359,7 @@ For example:
 DECLARE grid : ARRAY[1:10, 1:10] OF INTEGER
 ```
 - indexes that can be used include all indexes between `<lower_bound>` and `<upper_bound>` **inclusive**
-- `<lower_bound> must be smaller than `<upper_bound>`
+- `<lower_bound>` must be smaller than `<upper_bound>`
 ### 2.01.2 Assigning to 2D Arrays 
 2D array declarations are written as:
 ```python
@@ -483,7 +484,7 @@ FUNCTION <procedure_identifier>(<parameter_type> <identifier> : <data_type>) : <
   RETURN <return_value>
 ENDFUNCTION
 ```
-For a practical implementation of both parameter types [click here]()
+For a practical implementation of both parameter types [click here](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide#byval-vs-byref)
 - if the identifier used for a parameter name is already declared in a scope of higher order, then the identifier for the lowest order in the scope will be used
 
 ## 2.04 Built-in Functions
@@ -528,4 +529,34 @@ ONECHAR(ThisString : STRING, Position: INTEGER) RETURNS CHAR
 - indexing of `CHAR` in `STRING` begins at 1 
 
 ## Appendix B
+
+### Square Array
+```python
+DECLARE square : ARRAY[1:10] OF INTEGER
+DECLARE i : INTEGER
+
+FOR i <- 1 TO 5
+  square[i] <- i ^ 2
+ENDFOR
+
+OUTPUT square # outputs {'[1]': 1, '[2]': 4, '[3]': 9, '[4]': 16, '[5]': 25}
+```
+
+### BYVAL vs BYREF
+```python
+FUNCTION add(BYVAL x : INTEGER, BYREF y : INTEGER) : INTEGER
+  x <- 20
+  y <- 20
+  RETURN x + y
+ENDFUNCTION
+
+DECLARE x, y : INTEGER
+
+x <- 10
+y <- 10
+
+OUTPUT CALL add(x, y)     # Outputs 40
+OUTPUT x                  # Outputs 10
+OUTPUT y                  # Outputs 20
+```
 
