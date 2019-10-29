@@ -417,6 +417,7 @@ WHILE NOT EOF("file.txt")
 ENDWHILE
 ```
 - for more information about functions [click here](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide/#203-structured-programming) 
+- for a practical example of file handling [click here](https://github.com/shehryar37/pseudocode-compiler/wiki/Syntax-Guide/#reading-and-writing-to-file) 
 
 ## 2.03 Structured Programming
 
@@ -558,5 +559,29 @@ y <- 10
 OUTPUT CALL add(x, y)     # Outputs 40
 OUTPUT x                  # Outputs 10
 OUTPUT y                  # Outputs 20
+```
+
+### Reading and Writing to File
+```python
+OPENFILE "file.txt" FOR WRITE
+
+DECLARE name : STRING
+DECLARE i : INTEGER
+
+FOR i <- 1 TO 3
+  INPUT name
+  WRITEFILE "file.txt", name
+ENDFOR
+
+CLOSEFILE "file.txt"
+
+OPENFILE "file.txt" FOR READ
+
+WHILE NOT EOF("file.txt")
+  READFILE "file.txt", name
+  OUTPUT name
+ENDWHILE
+
+CLOSEFILE "file.txt"
 ```
 
