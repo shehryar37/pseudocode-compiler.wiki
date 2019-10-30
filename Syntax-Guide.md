@@ -53,7 +53,7 @@ word <- "Hello"
 - it is not possible to declare a variable and assign to it on the same line  
 - enclose expressions of data type `STRING` and `CHAR` within double quotes
 
-## 1.03 Constants ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+## 1.03 Constants
 
 Constant declarations are written as:  
 ```python
