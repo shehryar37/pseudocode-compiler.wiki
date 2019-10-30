@@ -11,12 +11,12 @@ Programming is a very powerful tool that allows you to solve complex problems by
 
 ## 1.01 Data Types
 
-Pseudo supports six(currently four) built-in data types:
+Pseudo supports six(currently five) built-in data types:
 - `INTEGER`
 - `REAL`
 - `STRING`
 - `BOOLEAN`
-- `CHAR` ![#f03c15](https://placehold.it/15/c5f015/000000?text=+)
+- `CHAR`
 - `DATE` ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
 
 ## 1.02 Variables
