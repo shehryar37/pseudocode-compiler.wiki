@@ -586,9 +586,9 @@ CLOSEFILE "file.txt"
 ```
 # 3. A Level
 
-## 3.1 User-Defined Data Types
+## 3.01 User-Defined Data Types
 
-### Declaring TYPE
+### 3.01.1 Declaring TYPE
 TYPE declarations can be made as follows:
 ```python
 TYPE <type_name>
