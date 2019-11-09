@@ -584,4 +584,23 @@ ENDWHILE
 
 CLOSEFILE "file.txt"
 ```
+# 3. A Level
+
+## 3.1 User-Defined Data Types
+
+### Declaring TYPE
+TYPE declarations can be made as follows:
+```python
+TYPE <type_name>
+  DECLARE <identifier1> : <data_type>
+  DECLARE <identifier2> : <data_type>
+ENDTYPE
+```
+For example:
+```python
+TYPE node
+  DECLARE value : INTEGER
+  DECLARE pointer : INTEGER
+ENDTYPE
+```
 
